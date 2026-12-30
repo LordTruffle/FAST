@@ -9,9 +9,9 @@ https://jmp2.uk/stvp-AT1500003M7
 https://jmp2.uk/stvp-AT1500005K6
 #EXTINF:-1 tvg-id="AT2400001WV" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2400001WV_20260818T045541SQUARE.png&h=250" group-title="SAMSUNG AT",DDR TV-Archiv
 https://jmp2.uk/stvp-AT2400001WV
-#EXTINF:-1 tvg-id="AT28000054P" tvg-logo="" group-title="SAMSUNG AT",Find the Pro
+#EXTINF:-1 tvg-id="AT28000054P" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT28000054P_20261201T052054SQUARE.png" group-title="SAMSUNG AT",Find the Pro
 https://jmp2.uk/stvp-AT28000054P
-#EXTINF:-1 tvg-id="AT2800006N0" tvg-logo="" group-title="SAMSUNG AT",TV total
+#EXTINF:-1 tvg-id="AT2800006N0" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2800006N0_20261201T052105SQUARE.png" group-title="SAMSUNG AT",TV total
 https://jmp2.uk/stvp-AT2800006N0
 #EXTINF:-1 tvg-id="AT30000053R" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT30000053R_20251111T013636SQUARE.png&h=250" group-title="SAMSUNG AT",Dating hinter Gittern
 https://jmp2.uk/stvp-AT30000053R
@@ -171,6 +171,8 @@ https://jmp2.uk/stvp-AT300009BI
 https://jmp2.uk/stvp-AT300044H2
 #EXTINF:-1 tvg-id="AT300045YS" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT300045YS_20261013T052521SQUARE.png&h=250" group-title="SAMSUNG AT",Poldark
 https://jmp2.uk/stvp-AT300045YS
+#EXTINF:-1 tvg-id="AT800002IP" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT800002IP_20260901T053029SQUARE.png&h=250" group-title="SAMSUNG AT",Space Live
+https://jmp2.uk/stvp-AT800002IP
 #EXTINF:-1 tvg-id="AT1100001B5" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1100001B5_20250107T022137SQUARE.png&h=250" group-title="SAMSUNG AT",Landlust TV
 https://jmp2.uk/stvp-AT1100001B5
 #EXTINF:-1 tvg-id="AT11000056T" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT11000056T_20260929T035739SQUARE.png&h=250" group-title="SAMSUNG AT",Rauchende Colts
@@ -181,7 +183,7 @@ https://jmp2.uk/stvp-AT1100006NI
 https://jmp2.uk/stvp-AT1300001GT
 #EXTINF:-1 tvg-id="AT14000022I" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT14000022I_20260811T045227SQUARE.png&h=250" group-title="SAMSUNG AT",StoryZoo & Friends
 https://jmp2.uk/stvp-AT14000022I
-#EXTINF:-1 tvg-id="AT16000037C" tvg-logo="" group-title="SAMSUNG AT",Talk?Now!
+#EXTINF:-1 tvg-id="AT16000037C" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT16000037C_20261208T055833SQUARE.png" group-title="SAMSUNG AT",Talk?Now!
 https://jmp2.uk/stvp-AT16000037C
 #EXTINF:-1 tvg-id="AT16000042Y" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT16000042Y_20261026T041551SQUARE.png&h=250" group-title="SAMSUNG AT",Beverly Hills 90210
 https://jmp2.uk/stvp-AT16000042Y
@@ -225,11 +227,11 @@ https://jmp2.uk/stvp-AT3800001SY
 https://jmp2.uk/stvp-AT4100001P2
 #EXTINF:-1 tvg-id="AT4100002MY" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4100002MY_20260120T031200SQUARE.png&h=250" group-title="SAMSUNG AT",Rabbids Invasion
 https://jmp2.uk/stvp-AT4100002MY
-#EXTINF:-1 tvg-id="AT41000030J" tvg-logo="" group-title="SAMSUNG AT",Christmas Vibes
+#EXTINF:-1 tvg-id="AT41000030J" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT41000030J_20261201T055007SQUARE.png" group-title="SAMSUNG AT",Christmas Vibes
 https://jmp2.uk/stvp-AT41000030J
-#EXTINF:-1 tvg-id="AT4100004H9" tvg-logo="" group-title="SAMSUNG AT",Holiday Fireplace Vibes
+#EXTINF:-1 tvg-id="AT4100004H9" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4100004H9_20261201T055014SQUARE.png" group-title="SAMSUNG AT",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-AT4100004H9
-#EXTINF:-1 tvg-id="AT44000073N" tvg-logo="" group-title="SAMSUNG AT",Keeping Up With...
+#EXTINF:-1 tvg-id="AT44000073N" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT44000073N_20261215T040729SQUARE.png" group-title="SAMSUNG AT",Keeping Up With...
 https://jmp2.uk/stvp-AT44000073N
 #EXTINF:-1 tvg-id="AT4500001S1" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4500001S1_20250624T021033SQUARE.png&h=250" group-title="SAMSUNG AT",Crime Time
 https://jmp2.uk/stvp-AT4500001S1
@@ -301,7 +303,7 @@ https://jmp2.uk/stvp-AT11000093N
 https://jmp2.uk/stvp-AT1100010IZ
 #EXTINF:-1 tvg-id="AT1400001YL" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1400001YL_20260127T040731SQUARE.png&h=250" group-title="SAMSUNG AT",Zee TV HD DE
 https://jmp2.uk/stvp-AT1400001YL
-#EXTINF:-1 tvg-id="AT1700001Y3" tvg-logo="" group-title="SAMSUNG AT",Manchester City
+#EXTINF:-1 tvg-id="AT1700001Y3" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1700001Y3_20261208T055814SQUARE.png" group-title="SAMSUNG AT",Manchester City
 https://jmp2.uk/stvp-AT1700001Y3
 #EXTINF:-1 tvg-id="AT19000012X" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT19000012X_20250107T022130SQUARE.png&h=250" group-title="SAMSUNG AT",Himmlisches Kino
 https://jmp2.uk/stvp-AT19000012X

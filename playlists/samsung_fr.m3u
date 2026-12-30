@@ -67,7 +67,7 @@ https://jmp2.uk/stvp-FR2100003H7
 https://jmp2.uk/stvp-FR2100004D7
 #EXTINF:-1 tvg-id="FR2400001TP" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2400001TP_20241015T042856SQUARE.png&h=250" group-title="SAMSUNG FR",Top Gear
 https://jmp2.uk/stvp-FR2400001TP
-#EXTINF:-1 tvg-id="FR26000128G" tvg-logo="" group-title="SAMSUNG FR",Nostagie Tubes
+#EXTINF:-1 tvg-id="FR26000128G" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000128G_20261208T061456SQUARE.png" group-title="SAMSUNG FR",Nostagie Tubes
 https://jmp2.uk/stvp-FR26000128G
 #EXTINF:-1 tvg-id="FR2900001UF" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2900001UF_20250916T003553SQUARE.png&h=250" group-title="SAMSUNG FR",BBC Series
 https://jmp2.uk/stvp-FR2900001UF
@@ -75,7 +75,7 @@ https://jmp2.uk/stvp-FR2900001UF
 https://jmp2.uk/stvp-FR3100002MQ
 #EXTINF:-1 tvg-id="FR3200001NQ" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3200001NQ_20260505T035829SQUARE.png&h=250" group-title="SAMSUNG FR",BBC Earth
 https://jmp2.uk/stvp-FR3200001NQ
-#EXTINF:-1 tvg-id="FR330000324" tvg-logo="" group-title="SAMSUNG FR",River Monsters
+#EXTINF:-1 tvg-id="FR330000324" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR330000324_20261208T061510SQUARE.png" group-title="SAMSUNG FR",River Monsters
 https://jmp2.uk/stvp-FR330000324
 #EXTINF:-1 tvg-id="FR34000032F" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR34000032F_20261013T053923SQUARE.png&h=250" group-title="SAMSUNG FR",Ça Chauffe en Cuisine
 https://jmp2.uk/stvp-FR34000032F
@@ -177,6 +177,8 @@ https://jmp2.uk/stvp-FR600002ZR
 https://jmp2.uk/stvp-FR700001VJ
 #EXTINF:-1 tvg-id="FR700002UP" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR700002UP_20261110T043826SQUARE.png&h=250" group-title="SAMSUNG FR",Mission Intervention
 https://jmp2.uk/stvp-FR700002UP
+#EXTINF:-1 tvg-id="FR70000695" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR70000695_20260901T054524SQUARE.png&h=250" group-title="SAMSUNG FR",Space Live
+https://jmp2.uk/stvp-FR70000695
 #EXTINF:-1 tvg-id="FR700007HY" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR700007HY_20260804T051433SQUARE.png&h=250" group-title="SAMSUNG FR",Brut.
 https://jmp2.uk/stvp-FR700007HY
 #EXTINF:-1 tvg-id="FR70000809" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR70000809_20260929T041457SQUARE.png&h=250" group-title="SAMSUNG FR",House of Creators
@@ -233,15 +235,15 @@ https://jmp2.uk/stvp-FR2500001BS
 https://jmp2.uk/stvp-FR2600010LM
 #EXTINF:-1 tvg-id="FR2600013P5" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600013P5_20261117T042244SQUARE.png&h=250" group-title="SAMSUNG FR",France 24
 https://jmp2.uk/stvp-FR2600013P5
-#EXTINF:-1 tvg-id="FR26000146V" tvg-logo="" group-title="SAMSUNG FR",Cuisine Ouverte
+#EXTINF:-1 tvg-id="FR26000146V" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR26000146V_20261208T061404SQUARE.png" group-title="SAMSUNG FR",Cuisine Ouverte
 https://jmp2.uk/stvp-FR26000146V
-#EXTINF:-1 tvg-id="FR2600015NK" tvg-logo="" group-title="SAMSUNG FR",Le jour où tout a basculé
+#EXTINF:-1 tvg-id="FR2600015NK" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR2600015NK_20261208T061427SQUARE.png" group-title="SAMSUNG FR",Le jour où tout a basculé
 https://jmp2.uk/stvp-FR2600015NK
-#EXTINF:-1 tvg-id="FR260001659" tvg-logo="" group-title="SAMSUNG FR",On n'est pas couché
+#EXTINF:-1 tvg-id="FR260001659" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR260001659_20261208T061503SQUARE.png" group-title="SAMSUNG FR",On n'est pas couché
 https://jmp2.uk/stvp-FR260001659
-#EXTINF:-1 tvg-id="FR27000020Z" tvg-logo="" group-title="SAMSUNG FR",DAZN Lite
+#EXTINF:-1 tvg-id="FR27000020Z" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR27000020Z_20261208T061412SQUARE.png" group-title="SAMSUNG FR",DAZN Lite
 https://jmp2.uk/stvp-FR27000020Z
-#EXTINF:-1 tvg-id="FR3000018HC" tvg-logo="" group-title="SAMSUNG FR",Rex
+#EXTINF:-1 tvg-id="FR3000018HC" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3000018HC_20261215T041147SQUARE.png" group-title="SAMSUNG FR",Rex
 https://jmp2.uk/stvp-FR3000018HC
 #EXTINF:-1 tvg-id="FR3600001R1" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600001R1_20261110T043841SQUARE.png&h=250" group-title="SAMSUNG FR",Un si grand soleil
 https://jmp2.uk/stvp-FR3600001R1
@@ -267,9 +269,9 @@ https://jmp2.uk/stvp-FR3900002FW
 https://jmp2.uk/stvp-FR3900003Y7
 #EXTINF:-1 tvg-id="FR4000003O1" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4000003O1_20260707T051731SQUARE.png&h=250" group-title="SAMSUNG FR",RMC Life
 https://jmp2.uk/stvp-FR4000003O1
-#EXTINF:-1 tvg-id="FR410000215" tvg-logo="" group-title="SAMSUNG FR",Christmas Vibes
+#EXTINF:-1 tvg-id="FR410000215" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR410000215_20261201T053354SQUARE.png" group-title="SAMSUNG FR",Christmas Vibes
 https://jmp2.uk/stvp-FR410000215
-#EXTINF:-1 tvg-id="FR4100003IU" tvg-logo="" group-title="SAMSUNG FR",Holiday Fireplace Vibes
+#EXTINF:-1 tvg-id="FR4100003IU" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4100003IU_20261201T053401SQUARE.png" group-title="SAMSUNG FR",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-FR4100003IU
 #EXTINF:-1 tvg-id="FR4200001BN" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4200001BN_20260528T055238SQUARE.png&h=250" group-title="SAMSUNG FR",La Maison France 5
 https://jmp2.uk/stvp-FR4200001BN
@@ -363,7 +365,7 @@ https://jmp2.uk/stvp-FRBA3300044VR
 https://jmp2.uk/stvp-FRBA3300046W4
 #EXTINF:-1 tvg-id="FR1400004VF" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1400004VF_20260421T123944SQUARE.png&h=250" group-title="SAMSUNG FR",Bloomberg TV+
 https://jmp2.uk/stvp-FR1400004VF
-#EXTINF:-1 tvg-id="FR17000038V" tvg-logo="" group-title="SAMSUNG FR",Manchester City
+#EXTINF:-1 tvg-id="FR17000038V" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR17000038V_20261208T061442SQUARE.png" group-title="SAMSUNG FR",Manchester City
 https://jmp2.uk/stvp-FR17000038V
 #EXTINF:-1 tvg-id="FR3100006XA" tvg-logo="https://tvpdotcomdynamiclogopeu.samsungcloud.tv/resize?url=https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3100006XA_20261026T042306SQUARE.png&h=250" group-title="SAMSUNG FR",Terra Mater Wild
 https://jmp2.uk/stvp-FR3100006XA
