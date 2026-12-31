@@ -67,6 +67,8 @@ https://jmp2.uk/stvp-CA1000004ZW
 https://jmp2.uk/stvp-CA110000152
 #EXTINF:-1 tvg-id="CA1100002J6" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1100002J6_20260609T034538SQUARE.png" group-title="SAMSUNG CA",It’s Anime
 https://jmp2.uk/stvp-CA1100002J6
+#EXTINF:-1 tvg-id="CA11000032G" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA11000032G_20250523T232021SQUARE.png" group-title="SAMSUNG CA",Unbeaten Sports Channel
+https://jmp2.uk/stvp-CA11000032G
 #EXTINF:-1 tvg-id="CA1300001DN" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1300001DN_20260421T140239SQUARE.png" group-title="SAMSUNG CA",Noovo Ça c’est drôle
 https://jmp2.uk/stvp-CA1300001DN
 #EXTINF:-1 tvg-id="CA1300002XC" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA1300002XC_20260421T140243SQUARE.png" group-title="SAMSUNG CA",DangerTV
@@ -239,7 +241,7 @@ https://jmp2.uk/stvp-CA3400004MA
 https://jmp2.uk/stvp-CA34000054K
 #EXTINF:-1 tvg-id="CA35000025N" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA35000025N_20260505T062309SQUARE.png" group-title="SAMSUNG CA",CTV Gets Real
 https://jmp2.uk/stvp-CA35000025N
-#EXTINF:-1 tvg-id="CA3500003OX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3500003OX_20260421T141228SQUARE.png" group-title="SAMSUNG CA",PFL
+#EXTINF:-1 tvg-id="CA3500003OX" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA3500003OX_20260421T141228SQUARE.png" group-title="SAMSUNG CA",MVP Combat
 https://jmp2.uk/stvp-CA3500003OX
 #EXTINF:-1 tvg-id="CA35000044I" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA35000044I_20260303T094706SQUARE.png" group-title="SAMSUNG CA",FilmRise Horror
 https://jmp2.uk/stvp-CA35000044I
@@ -561,7 +563,7 @@ https://jmp2.uk/stvp-CABD1200034DU
 https://jmp2.uk/stvp-CABD1200035WW
 #EXTINF:-1 tvg-id="CABD1200036YT" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200036YT_20260421T141036SQUARE.png" group-title="SAMSUNG CA",Stingray Classic Rock
 https://jmp2.uk/stvp-CABD1200036YT
-#EXTINF:-1 tvg-id="CABD1200037BS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200037BS_20261102T091258SQUARE.png" group-title="SAMSUNG CA",Stingray Greatest Holiday Hits
+#EXTINF:-1 tvg-id="CABD1200037BS" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200037BS_20261102T091258SQUARE.png" group-title="SAMSUNG CA",Stingray Greatest Hits
 https://jmp2.uk/stvp-CABD1200037BS
 #EXTINF:-1 tvg-id="CABD1200038NZ" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CABD1200038NZ_20260915T034646SQUARE.png" group-title="SAMSUNG CA",XITE Hits
 https://jmp2.uk/stvp-CABD1200038NZ
@@ -589,5 +591,3 @@ https://jmp2.uk/stvp-CAAJ34000089L
 https://jmp2.uk/stvp-CAAJ3400013EH
 #EXTINF:-1 tvg-id="CAAJ34000158F" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CAAJ34000158F_20260421T140108SQUARE.png" group-title="SAMSUNG CA",MHz Now
 https://jmp2.uk/stvp-CAAJ34000158F
-#EXTINF:-1 tvg-id="CA11000032G" tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/CA11000032G_20250523T232021SQUARE.png" group-title="SAMSUNG CA",Unbeaten Sports Channel
-https://jmp2.uk/stvp-CA11000032G
