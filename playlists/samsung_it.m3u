@@ -103,6 +103,8 @@ https://jmp2.uk/stvp-IT3600004TW
 https://jmp2.uk/stvp-IT3600005AL
 #EXTINF:-1 tvg-id="IT3900003FE" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IT3900003FE_20250211T014001SQUARE.png" group-title="SAMSUNG IT",Hell's Kitchen
 https://jmp2.uk/stvp-IT3900003FE
+#EXTINF:-1 tvg-id="IT3900005MJ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IT3900005MJ_20261208T061708.png" group-title="SAMSUNG IT",Juventus Play
+https://jmp2.uk/stvp-IT3900005MJ
 #EXTINF:-1 tvg-id="ITBA2200008IM" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA2200008IM_20251111T012413SQUARE.png" group-title="SAMSUNG IT",Radio Italia Live
 https://jmp2.uk/stvp-ITBA2200008IM
 #EXTINF:-1 tvg-id="ITBA33000374G" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBA33000374G_20241022T043949SQUARE.png" group-title="SAMSUNG IT",5-Minuti Creativi
@@ -387,5 +389,3 @@ https://jmp2.uk/stvp-ITBD1000006RD
 https://jmp2.uk/stvp-ITBD140000119
 #EXTINF:-1 tvg-id="ITBD1400003D0" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ITBD1400003D0_20261110T044230SQUARE.png" group-title="SAMSUNG IT",Cinemadame
 https://jmp2.uk/stvp-ITBD1400003D0
-#EXTINF:-1 tvg-id="IT3900005MJ" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/10/IT3900005MJ_20261208T061708.png" group-title="SAMSUNG IT",Juventus Play
-https://jmp2.uk/stvp-IT3900005MJ
